@@ -1,11 +1,9 @@
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/header-dark-mobile.svg">
-  <source media="(max-width: 767px)" srcset="./assets/header-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Iván Acosta Capurro, software engineer in Buenos Aires. Career timeline: Grupo MOST, Gire Soluciones, Santander Tecnología, Globant, Modernize, Accenture, and Improving since 2025." src="./assets/header-light.svg" width="100%">
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/ficha-dark-mobile.svg">
+  <source media="(max-width: 767px)" srcset="./assets/ficha-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ficha-dark.svg">
+  <img alt="Iván Acosta Capurro. Software Engineer at Improving, Buenos Aires, 10+ years of experience. .NET, C#, Azure, Angular, PostgreSQL. Claude Code, Cursor, Codex, MCP. icapurro.dev" src="./assets/ficha-light.svg" width="100%">
 </picture>
-
-I have more than 10 years of experience in .NET, distributed systems and Azure. I work with agentic coding tools every day, in production and in my own projects.
 
 [icapurro.dev](https://icapurro.dev) &nbsp; [CV (PDF)](https://icapurro.dev/ivan-acosta-capurro-cv.pdf) &nbsp; [Email](mailto:ivanacostacap@gmail.com)
 
@@ -19,14 +17,3 @@ I have more than 10 years of experience in .NET, distributed systems and Azure. 
 
 **Supermarket** is an API, a desktop app and a web panel in one monorepo. The code is private.
 <br>`ASP.NET` `C#` `WPF` `Angular` `PostgreSQL`
-
-### What I work with
-
-**.NET and Azure**
-<br>`.NET Core` `C#` `EF Core` `Azure Functions` `Service Bus` `API Management` `Entra ID` `Docker`
-
-**Agentic coding**
-<br>`Claude Code` `Cursor` `Codex` `OpenCode` `AGENTS.md` `Agent skills` `MCP`
-
-**Frontend and data**
-<br>`Angular` `Blazor` `WPF` `PostgreSQL` `SQL Server`
